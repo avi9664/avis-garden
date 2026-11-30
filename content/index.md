@@ -11,6 +11,13 @@ Hi, I’m Avi, and I’m interested in energy justice! <br /><br /> Extreme weat
 
 ## Here’s a summary of the projects that I’ve worked on:
 
+--- 
+### Rate design and energy affordability research
+_Energy Regulation and Public Policy, September 2026 - December 2026_
+#financial-data-analysis, #historical-text, #energy, #ratemaking
+- Analyzed historical proceeding dockets and extracted data of electric and gas rates from annual true-up documents for the California Public Advocates’ Office.
+
+
 ---
 ### [[Identifying Energy-Vulnerable Communities for a Building Decarbonization Survey]]
 _Local Clean Energy Alliance, May - August 2026_
@@ -28,7 +35,7 @@ _Development Engineering C200, August 2025 - August 2026_
 ---
 ### [[Comparing the Environmental Impacts of Renewable and Nonrenewable Energy Sources for Data Centers]]
 _Environmental Life Cycle Analysis, September 2026 - present_
-#energy #environmental-life-cycle-analysis #carbon-emissions
+#energy, #environmental-life-cycle-analysis, #carbon-emissions
 - Calculated carbon emissions and water consumption of natural gas electricity generation for a data center using federal LCA Commons
 - Estimated the total generated energy needed for data centers in California, Mumbai, and Beijing based on transmission loss, type of cooling system, and climate. 
 ---
