@@ -237,7 +237,7 @@ plugins:
       position: afterBody
       priority: 10
   - source: "@quartz-community/recent-notes"
-    enabled: true
+    enabled: false
     options:
       title: Recent Notes
       limit: 5
