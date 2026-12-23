@@ -33,7 +33,7 @@ _Development Engineering C200, August 2025 - August 2026_
 - Installed and documented software requirements for an ultrasonic water level sensor and a low-range, wide area network technology to reach community members when the internet goes down.
 
 ---
-### [[Comparing the Environmental Impacts of Renewable and Nonrenewable Energy Sources for Data Centers]]
+### Comparing the Environmental Impacts of Renewable and Nonrenewable Energy Sources for Data Centers
 _Environmental Life Cycle Analysis, September 2026 - present_
 #energy, #environmental-life-cycle-analysis, #carbon-emissions
 - Calculated carbon emissions and water consumption of natural gas electricity generation for a data center using federal LCA Commons
